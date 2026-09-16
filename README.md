@@ -2,6 +2,11 @@
 
 Modern, SEO-optimized React website for SOOR Technologies - Kuwait's leading Odoo ERP partner.
 
+## Status
+
+
+Last reviewed: September 2026 · release v2026.09
+
 ## Features
 
 - Modern React 19 with Vite
