@@ -4,7 +4,6 @@ Modern, SEO-optimized React website for SOOR Technologies - Kuwait's leading Odo
 
 ## Status
 
-
 Last reviewed: September 2026 · release v2026.09
 
 ## Features
