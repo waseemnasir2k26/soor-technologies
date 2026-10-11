@@ -1,0 +1,4 @@
+- soor-technologies is a public React 19 + Vite + Tailwind 4 marketing site for SOOR Technologies (Odoo ERP partner, Kuwait) with four routes and Vercel config; the repo has only the February 2026 initial commit plus release commits.
+- Reviewed October 2026: tree re-checked; the README has no external links to verify.
+- Known gaps: README code fences are escaped and render literally on GitHub; README says MIT but no LICENSE existed, so a standard MIT LICENSE was added in this release; no tests or CI; the contact form has no documented backend.
+- Release housekeeping only: package version 1.1.0 to 1.2.0, Status line, changelog, LICENSE and Work with SkynetLabs section. No application code changes.
